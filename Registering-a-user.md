@@ -6,7 +6,7 @@ In order to use the system from any other perspective than that of plain audienc
 * [A role](#available-roles) - _Defines your privileges in the system_
 * [A club](#clubs) - _Users not part of the `Admin` role, must also belong to a `Club`._
 
-Users can be created in two ways: 
+## Users can be created in two ways: 
 
 If you already have access to the system, there is a configuration panel called `Users` where you can add additional users. But you can never add a user to a different club than your own, or a higher privilege level (role) than your own.
 ![Control panel](./images/user_setup/control_panel.png)
