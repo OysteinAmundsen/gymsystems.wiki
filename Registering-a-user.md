@@ -6,6 +6,16 @@ In order to use the system from any other perspective than that of plain audienc
 * [A role](#available-roles) - _Defines your privileges in the system_
 * [A club](#clubs) - _Users not part of the `Admin` role, must also belong to a `Club`._
 
+Users can be created in two ways: 
+
+If you already have access to the system, there is a configuration panel called `Users` where you can add additional users. But you can never add a user to a different club than your own, or a higher privilege level (role) than your own.
+![Control panel](./images/user_setup/control_panel.png)
+![User creation](./images/user_setup/creation.png)
+
+The other way is through a self registration panel found during login. Organizers of tournaments, or club representatives wanting to partake in tournaments are encouraged to register themselves.
+![Login](./images/user_setup/login.png)
+![Registration](./images/user_setup/registration.png)
+
 # Available roles
 
 In the `/register` panel, you can only register a user with either the `Club` role or the `Organizer` role. If you require any other type of role, you will need to talk to someone with higher privileges to set this up for you.
