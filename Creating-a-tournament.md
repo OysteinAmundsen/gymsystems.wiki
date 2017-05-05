@@ -15,7 +15,9 @@ This will automatically create a few default values
 These default values are editable. Click on the row to get an editor, or drag and drop to edit the sequence in which they appear.
 ![Tournament default disciplines editor](./images/tournament_setup/tournament_editor_defaults_disciplines_editor.png)
  
-When you are happy with both the content and the sequence, you can add teams. There is a authentication role `Club` which can be applied to given users, allowing them to log in and get access to add their own teams to this tournament. 
+## Adding teams
+
+It is now time for clubs to signup and add their teams. There is a authentication role `Club` which can be applied to given users, allowing them to log in and get access to add their own teams to this tournament. 
 ![Tournament teams](./images/tournament_setup/tournament_editor_teams.png)
  
 Choose `Teams` and `Add team`
@@ -23,8 +25,10 @@ Choose `Teams` and `Add team`
  
 A team has a name, a division and one or more disciplines to compete in.
 ![Tournament done adding teams](./images/tournament_setup/tournament_editor_teams_done.png)
- 
-When you are done adding teams, you can create a schedule. The schedule can be created and re-created many times, so you can setup a preliminary schedule before all clubs are done adding teams.
+
+## Create your tournament schedule
+
+When all the clubs are done adding their teams, you can create a schedule. The schedule can be created and re-created many times, so you can setup a preliminary schedule before all clubs are done adding teams.
 ![Tournament schedule](./images/tournament_setup/tournament_editor_schedule.png)
  
 Choose `Schedule` and `Calculate schedule`
@@ -34,5 +38,5 @@ If for some reason you are unhappy with the sequence in which teams appear in th
  
 When you are happy, click `Save`
 
-The tournament schedule is now available for the public.
+The tournament schedule is now available for the public, and the tournament is ready to start.
  
