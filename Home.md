@@ -4,4 +4,4 @@ This is the documentation for our system.
 
 # Contents
 
-* [Registering a user](../Registering-a-user)
+* [Registering a user](Registering-a-user)
