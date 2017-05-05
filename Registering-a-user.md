@@ -26,7 +26,7 @@ An `Admin` user has total unrestricted access to the entire system. This user gr
 
 ### 2. Organizer
 
-An `Organizer` **can create tournaments**, add/remove disciplines, divisions and teams and create a schedule for the tournament. But you can only edit your own tournaments. Others are visible, but editing is prohibited.
+An `Organizer` [**can create tournaments**](../Creating-a-tournament), add/remove disciplines, divisions and teams and create a schedule for the tournament. But you can only edit your own tournaments. Others are visible, but editing is prohibited.
 
 This user group can self register via the `/register` panel, or be created by another `Organizer` or `Admin`. Be aware that if another `Organizer` creates this type of user, they will only be able to register users to their own [club](#clubs)
 
@@ -36,7 +36,7 @@ These users are invited by an `Organizer`, and is intended to work beside the ju
 
 ### 4. Club
 
-A `Club` representative can **add/edit their own teams to tournaments.**. They will not be able to see any other team than those from the same `Club`. This user group is usually self registered via the `/register` panel.
+A `Club` representative can [**add/edit their own teams to tournaments.**](../Creating-a-tournament#adding-teams). They will not be able to see any other team than those from the same `Club`. This user group is usually self registered via the `/register` panel.
 
 # Clubs
 
