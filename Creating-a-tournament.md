@@ -1,4 +1,4 @@
-In order to add a new tournament, you need to be logged in as a user with at least `Organizer` privileges.
+In order to add a new tournament, you need to be logged in as a user with at least [`Organizer`](Registering-a-user#2-organizer) privileges.
 From the `Configure` menu, click `Add tournament`.
 ![Add tournament](./images/tournament_setup/tournament_add.png)
 
@@ -17,7 +17,7 @@ These default values are editable. Click on the row to get an editor, or drag an
  
 ## Adding teams
 
-It is now time for clubs to signup and add their teams. There is a authentication role `Club` which can be applied to given users, allowing them to log in and get access to add their own teams to this tournament. 
+It is now time for clubs to signup and add their teams. There is a authentication role [`Club`](Registering-a-user#clubs) which can be applied to given users, allowing them to log in and get access to add their own teams to this tournament. 
 ![Tournament teams](./images/tournament_setup/tournament_editor_teams.png)
  
 Choose `Teams` and `Add team`
