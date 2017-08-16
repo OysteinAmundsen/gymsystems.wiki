@@ -1,5 +1,3 @@
-# Tournament
-
 A tournament is an event with a set date span and a location. The date span will have a set of timespans attached, defining start and end time per day in the tournaments period.
 
 # How to create (ORGANIZER TASK)

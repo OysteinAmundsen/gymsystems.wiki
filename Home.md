@@ -1,4 +1,4 @@
-# Welcome to the gymsystems wiki!
+Welcome to the gymsystems wiki!
 
 This is the user manual for [GymSystems](https://www.gymsystems.org).
 

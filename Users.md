@@ -10,7 +10,7 @@ The functionality of the system is very much based on the authority you as a use
 
 * #### Club
 
-  As a `Club representative`, you will be able to [**register gymnasts**](Clubs#register_gymnasts) and [**arrange them in teams**](Clubs#arrange_in_teams). You will be able to [**view past achievements**](Clubs#view_statistics) and get an overview on your teams progress. When tournaments are available, you can easily [**enter your teams**](Tournament#adding-teams), and **upload music** for each team and discipline.
+  As a `Club representative`, you will be able to [**register gymnasts**](Clubs#register-gymnasts) and [**arrange them in teams**](Clubs#arrange-in-teams). You will be able to [**view past achievements**](Clubs#view-statistics) and get an overview on your teams progress. When tournaments are available, you can easily [**enter your teams**](Tournament#adding-teams-club-task), and **upload music** for each team and discipline.
 
   Now an `Organizer` only has the privileges to manage tournament he/she has created. For any other tournament, he/she has `Club representative` privileges.
 
@@ -22,7 +22,7 @@ The functionality of the system is very much based on the authority you as a use
 
 * #### Organizer
 
-  As an `Organizer`, you will be able to [**create tournaments**](Tournament#how_to_create) and invite clubs to enter. We will automatically calculate the **execution schedule** for you and make sure all teams entered are represented. You will of course be able to manually rearrange at will. 
+  As an `Organizer`, you will be able to [**create tournaments**](Tournament#how-to-create-organizer-task) and invite clubs to enter. We will automatically calculate the **execution schedule** for you and make sure all teams entered are represented. You will of course be able to manually rearrange at will. 
 
 * #### Admin
 
