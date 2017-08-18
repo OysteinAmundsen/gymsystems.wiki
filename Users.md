@@ -6,7 +6,7 @@ The functionality of the system is very much based on the authority you as a use
 
 * #### Spectator (Not logged in)
 
-  Everyone without a login is a `Spectator`, and will be able to **browse the results** of past tournaments and view information on upcoming tournaments. You will be able to **follow** the current tournament with [**live updates**](Event#live-view) as they are published.
+  Everyone without a login is a `Spectator`, and will be able to [**browse the results**](Event#results-view) of past tournaments and view information on upcoming tournaments. You will be able to follow the current tournament with [**live updates**](Event#live-view) as they are published.
 
 * #### Club
 
@@ -18,7 +18,7 @@ The functionality of the system is very much based on the authority you as a use
   
   These users are usually invited by an `Organizer`, and is intended to [work beside the judges](Event#from-a-secretariats-viewpoint) to insert scores into the system.
 
-  When executing the tournament, an `Organizer` or its `Secretariat` can **start and stop** a teams execution at the [push of a button](Event#start-and-stop-execution), and the teams own uploaded music will follow. You will be able to [**register points**](Event#from-a-secretariats-viewpoint) as they come in and you will have full control over when the [total score is to be published](Event#publishing-scores). The system also provides [**in-hall monitor display**](Event#in-hall-monitor-displays), giving audience running information about the scores and currently executing team.
+  When executing the tournament, an `Organizer` or its `Secretariat` can [**start and stop**](Event#start-and-stop-execution) a teams execution at the push of a button, and the teams own uploaded music will follow. You will be able to [**register points**](Event#from-a-secretariats-viewpoint) as they come in and you will have full control over when the [total score is to be published](Event#publishing-scores). The system also provides [**in-hall monitor display**](Event#in-hall-monitor-displays), giving audience running information about the scores and currently executing team.
 
 * #### Organizer
 
