@@ -7,3 +7,5 @@ A `Club` defines a users "home". For most users, they are only privileged to see
 ## Arrange in teams
 
 ## View statistics
+
+> Next [how to create tournaments](Tournament)

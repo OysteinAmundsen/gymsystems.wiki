@@ -50,3 +50,4 @@ When you are happy, click `Save`
 
 The tournament schedule is now available for the public, and the tournament is ready to start.
  
+ > Next [how to execute a tournament](Event)

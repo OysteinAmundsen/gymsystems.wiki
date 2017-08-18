@@ -48,3 +48,5 @@ The other way is through a self registration panel found during login. Organizer
 ![Registration](./images/user_setup/registration.png)
 
 In the [register](https://www.gymsystems.org/register) panel, you can only register a user with either the `Club` role or the `Organizer` role. If you require any other type of role, you will need to talk to someone with higher privileges to set this up for you.
+
+> Next [Clubs](Clubs)
