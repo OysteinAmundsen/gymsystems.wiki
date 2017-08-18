@@ -1,5 +1,3 @@
-Welcome to the gymsystems wiki!
-
 This is the user manual for [GymSystems](https://www.gymsystems.org).
 
 Our system is both for the public to view details and results of current and past tournaments, and for clubs and organizers of tournaments to manage tournament execution and keep track of club and team progress. 
