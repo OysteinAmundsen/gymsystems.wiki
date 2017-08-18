@@ -6,23 +6,25 @@ The functionality of the system is very much based on the authority you as a use
 
 * #### Spectator (Not logged in)
 
-  Everyone without a login is a `Spectator`, and will be able to **browse the results** of past tournaments and view information on upcoming tournaments. You will be able to **follow** the current tournament with **live updates** as they are published.
+  Everyone without a login is a `Spectator`, and will be able to **browse the results** of past tournaments and view information on upcoming tournaments. You will be able to **follow** the current tournament with [**live updates**](Event#live-view) as they are published.
 
 * #### Club
 
   As a `Club representative`, you will be able to [**register gymnasts**](Clubs#register-gymnasts) and [**arrange them in teams**](Clubs#arrange-in-teams). You will be able to [**view past achievements**](Clubs#view-statistics) and get an overview on your teams progress. When tournaments are available, you can easily [**enter your teams**](Tournament#adding-teams-club-task), and **upload music** for each team and discipline.
 
-  Now an `Organizer` only has the privileges to manage tournament he/she has created. For any other tournament, he/she has `Club representative` privileges.
+  You will only be able to register and edit teams belonging to your own club. 
 
 * #### Secretariat
   
-  These users are usually invited by an `Organizer`, and is intended to work beside the judges to insert scores into the system.
+  These users are usually invited by an `Organizer`, and is intended to [work beside the judges](Event#from-a-secretariats-viewpoint) to insert scores into the system.
 
-  When executing the tournament, an `Organizer` or its `Secretariat` can **start and stop** a teams execution at the push of a button, and the teams own uploaded music will follow. You will be able to **register points** as they come in and you will have full control over when the total score is to be published. The system also provides **in-hall monitor display**, giving audience running information about the scores and currently executing team.
+  When executing the tournament, an `Organizer` or its `Secretariat` can **start and stop** a teams execution at the [push of a button](Event#start-and-stop-execution), and the teams own uploaded music will follow. You will be able to [**register points**](Event#from-a-secretariats-viewpoint) as they come in and you will have full control over when the [total score is to be published](Event#publishing-scores). The system also provides [**in-hall monitor display**](Event#in-hall-monitor-displays), giving audience running information about the scores and currently executing team.
 
 * #### Organizer
 
   As an `Organizer`, you will be able to [**create tournaments**](Tournament#how-to-create-organizer-task) and invite clubs to enter. We will automatically calculate the [**execution schedule**](Tournament#create-your-tournament-schedule-organizer-task) for you and make sure all teams entered are represented. You will of course be able to manually rearrange at will. 
+
+  An `Organizer` only has the privileges to manage tournament he/she has created. For any other tournament, he/she has `Club representative` privileges.
 
 * #### Admin
 
