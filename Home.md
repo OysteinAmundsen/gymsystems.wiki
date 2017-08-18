@@ -7,8 +7,14 @@ Our system is both for the public to view details and results of current and pas
 
 ## Contents
 
-* [Users](Users)
-* [Clubs](Clubs)
-* [Tournament](Tournament)
+### Configuration 
+
+* [Users](Users) - _User roles and how to create users_
+* [Clubs](Clubs) - _What club representatives can get from the system_
+* [Tournament](Tournament) - _How to create and partake in tournaments_
+
+### Execution
+
+* [Event](Event) - _How a Tournament is executed_
 
 If you find the manual lacking information, please either open an issue, or create a pull request. We welcome all contributions.

@@ -22,7 +22,7 @@ The functionality of the system is very much based on the authority you as a use
 
 * #### Organizer
 
-  As an `Organizer`, you will be able to [**create tournaments**](Tournament#how-to-create-organizer-task) and invite clubs to enter. We will automatically calculate the **execution schedule** for you and make sure all teams entered are represented. You will of course be able to manually rearrange at will. 
+  As an `Organizer`, you will be able to [**create tournaments**](Tournament#how-to-create-organizer-task) and invite clubs to enter. We will automatically calculate the [**execution schedule**](Tournament#create-your-tournament-schedule-organizer-task) for you and make sure all teams entered are represented. You will of course be able to manually rearrange at will. 
 
 * #### Admin
 
