@@ -12,10 +12,14 @@ The roles are based on level inheritance, which means that the higher roles inhe
 
 A `spectator` is defined as the audience, and has only access to view the tournament schedule live list and the results board. 
 
+#### Live view
+
 ![live-view](./images/events/liveView_public.png)
 
 The schedule live view displays the schedule as a data-grid, where each row represents one team executing a single discipline. It's called a live view, because data will be pushed to your browser automatically when there are changes available. 
 The team currently on the floor is marked as a light green row. The score column will update automatically as scores are actively published.
+
+#### Results view
 
 ![results](./images/events/results.png)
 
@@ -33,9 +37,28 @@ The `secretariat` (also known as punchers) sit besides the judges and receives s
 
 ## From an [organizers](Users#organizer) viewpoint
 
-During the event, the `organizer` will act as the secretariat supervisor. When the scores are entered, they need to be published in order to be made available to the audience. The `organizer` or `secretariat` supervisor will view an extra action column in the live view. This will contain buttons for starting and stopping the execution of a team, and publish scores. Usually one dedicated person in the `secretariat` or preferebly the `organizer` is responsible for this.
+During the event, the `organizer` will act as the secretariat supervisor. The `secretariat` has the same set of privileges here, but we recommend there be one dedicated person in charge of running the event. 
+
+#### Publishing scores
+
+When the scores are entered, they need to be published in order to be made available to the audience. The `organizer` or `secretariat` supervisor will view an extra action column in the live view. This will contain buttons for starting and stopping the execution of a team, and publish scores.
 
 ![action buttons](./images/events/actionButtons.png)
 
+#### Start and stop execution
+
 The start and stop buttons also control the music. Each team has uploaded a music score which they want played when they are executing their discipline. It is therefore recommended that the person responsible for starting and stopping teams has a dedicated computer which is also hooked up to the sound system of the arrangement.
 
+#### In-hall monitor displays
+
+The `organizer` or the `secretariat` supervisor will also have the opportunity to setup dedicated in-hall monitors which will allways display updated information about the tournament.
+
+![displays](./images/events/display_overview.png)
+
+#### Rollback scoreboard
+
+The `organizer` has one privilege the `secretariat` does not have. The ability to rollback the execution. If anything goes wrong and the execution plan needs to be reset to a point, the `organizer` is the only person who can do this. It is done from the score editor with a special `Rollback to here` button:
+
+![rollback](./images/events/scoreEditor_rollback.png)
+
+Be aware that this will delete all scores in this row and every row after, so use with caution.
