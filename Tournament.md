@@ -38,6 +38,7 @@ If your club has [pre-registered teams](./Clubs#arrange-in-teams), typing in the
 
 When your are done, click save. If you forget to upload music, you should see your team in the table, where the disciplines missing music are marked in red.
 
+
 ## Create your tournament schedule (ORGANIZER TASK)
 
 When all the clubs are done adding their teams, you can create a schedule. The schedule can be created and re-created many times, so you can setup a preliminary schedule before all clubs are done adding teams.

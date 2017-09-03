@@ -10,6 +10,7 @@ A club should enter all it's members. By clicking `Add member` (or if you like w
 
 ![Add members](./images/club_setup/configure_clubs-add_member.png)
 
+
 ## Arrange in teams
 
 The teams section will allow the club to pre-arrange gymnasts into teams. These teams work as a blueprint, stamping out a team ready for [tournaments](./Tournament#adding-teams-club-task)
