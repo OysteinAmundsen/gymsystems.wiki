@@ -30,9 +30,11 @@ These default values are editable, allowing you to finetune exactly how your tou
 
 It is now time for clubs to signup and add their teams. Choose `Teams` and `Add team`
 ![Tournament adding teams](./images/tournament_setup/tournament_editor_teams_add.png)
- 
+
 A team has a name, a division and one or more disciplines to compete in.
 This is also the place to upload your music. To the right of each discipline row, a ♫ icon will be visible if that discipline is checked. Click on this to upload music which will be played when this team is executing that particular discipline. One song per discipline per team.
+ 
+If your club has [pre-registered teams](./Clubs#arrange-in-teams), typing in the `name` field will auto search in your team setup and create a copy of this setup here. This means that you can freely drag in or rearrange your clubs members as you will, for this tournament only. 
 
 When your are done, click save. If you forget to upload music, you should see your team in the table, where the disciplines missing music are marked in red.
 
